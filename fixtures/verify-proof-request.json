@@ -1,0 +1,26 @@
+{
+  "expected_block_hash": "e445e65a1f2c2b605f48200fc4186105fc31bcc33c15ace20791878474360487",
+  "header": {
+    "batch_digest": "d73c778c93d80bf007caab7771057e22037abb97662b8fe59483dcb41608cf48",
+    "height": 0,
+    "merkle_root": "8ad5250d7e30062029e33ba8ba0af85e1449c7e903c128ceecfa83c69d66ae31",
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "record_count": 3,
+    "version": 1
+  },
+  "proof": {
+    "block_hash": "e445e65a1f2c2b605f48200fc4186105fc31bcc33c15ace20791878474360487",
+    "index": 2,
+    "leaf_count": 3,
+    "record_digest": "64b934940125748ebdea9fc2f22ec677d65a180bc5c6df70f6991f9a3d1763e0",
+    "siblings": [
+      "64b934940125748ebdea9fc2f22ec677d65a180bc5c6df70f6991f9a3d1763e0",
+      "d01a14c003c01956ca53d79a8e7fbc88e66e299d7cbc67cfe0eea35e703d7dbe"
+    ]
+  },
+  "record": {
+    "evidence_sha256": "db4160af46eaeb177a40b9013da65a01802b2c3e65327919170e40332052f0f6",
+    "kind": "receipt",
+    "record_id": "DEMO-R-000003"
+  }
+}

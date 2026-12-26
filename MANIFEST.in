@@ -1,0 +1,7 @@
+include LICENSE CONTRIBUTING.md SECURITY.md
+include README.md
+include pyproject.toml
+recursive-include fixtures *.json
+recursive-include tests *.py
+recursive-include docs *.py *.txt
+global-exclude *.py[cod]

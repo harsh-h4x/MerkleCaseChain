@@ -1,0 +1,62 @@
+[
+  {
+    "block_hash": "e445e65a1f2c2b605f48200fc4186105fc31bcc33c15ace20791878474360487",
+    "header": {
+      "batch_digest": "d73c778c93d80bf007caab7771057e22037abb97662b8fe59483dcb41608cf48",
+      "height": 0,
+      "merkle_root": "8ad5250d7e30062029e33ba8ba0af85e1449c7e903c128ceecfa83c69d66ae31",
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "record_count": 3,
+      "version": 1
+    },
+    "record_digests": [
+      "226fc6350a8b5b41de1cf2a5ecdd8711c6310fee9ec5e55f694c0dc780066130",
+      "f2221887f3fe6b2882de339ba0bf02ad8e5edf401fc2be3ef6870dd996e59dab",
+      "64b934940125748ebdea9fc2f22ec677d65a180bc5c6df70f6991f9a3d1763e0"
+    ],
+    "records": [
+      {
+        "evidence_sha256": "80c7d5de579407883421769376ecafc087f5914dedbb5da91ab8b2ceeb7ef048",
+        "kind": "receipt",
+        "record_id": "DEMO-R-000001"
+      },
+      {
+        "evidence_sha256": "67823c332b2a6b027b5eb1ea1447553fc1857871cd8bb58a165d5ed1c7c606d2",
+        "kind": "receipt",
+        "record_id": "DEMO-R-000002"
+      },
+      {
+        "evidence_sha256": "db4160af46eaeb177a40b9013da65a01802b2c3e65327919170e40332052f0f6",
+        "kind": "receipt",
+        "record_id": "DEMO-R-000003"
+      }
+    ]
+  },
+  {
+    "block_hash": "4f773c4db48805aa78ec9f883c930d17db0dd1f01bc34b98480df3b0374e84c0",
+    "header": {
+      "batch_digest": "78c65df34411c1563aa987b463d5d6d534499d24036b47069febaa46a1e044c8",
+      "height": 1,
+      "merkle_root": "fb328455516204c0aae1619ce74507fc8a8e06ddc0b9d141406cd78fb84095a5",
+      "previous_hash": "e445e65a1f2c2b605f48200fc4186105fc31bcc33c15ace20791878474360487",
+      "record_count": 2,
+      "version": 1
+    },
+    "record_digests": [
+      "49167161e2b557b00b9d1426996c5031b47803139058a444be253c3636ddba58",
+      "ad4afdd88820bd35d594407deb254f8c3701a1af9e6d953d7b1933c286e89f4d"
+    ],
+    "records": [
+      {
+        "evidence_sha256": "85b33a37069759c4977b59eb0302d4ac170bf8b2aecfeef50a13c62f2d422ed8",
+        "kind": "review",
+        "record_id": "DEMO-R-000004"
+      },
+      {
+        "evidence_sha256": "50d95bc36c772b364721d9a52529925ca78f31bd936148891d9b331c047a2729",
+        "kind": "note",
+        "record_id": "DEMO-R-000005"
+      }
+    ]
+  }
+]

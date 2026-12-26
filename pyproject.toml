@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "merklecasechain"
+version = "0.1.0"
+description = "Offline educational hash-linked evidence ledger and Merkle proof library with simulated replica voting"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Harsh Sharma"}]
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/harsh-h4x/MerkleCaseChain"
+Issues = "https://github.com/harsh-h4x/MerkleCaseChain/issues"
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.9,<2"]
+
+[project.scripts]
+merklecasechain = "merklecasechain.cli:main"
+merklecasechain-mcp = "merklecasechain.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

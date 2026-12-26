@@ -1,0 +1,15 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+MCP tools: inspect_evidence_chain, verify_inclusion_proof
+inspect_evidence_chain {"block_count": 2, "external_tip_checked": true, "limitation": "Internal consistency only; no authenticity or real distributed consensus.", "record_count": 5, "tip": "4f773c4db48805aa78ec9f883c930d17db0dd1f01bc34b98480df3b0374e84c0", "valid": true}
+verify_inclusion_proof {"limitation": "Inclusion consistency only; no authentication.", "valid": true}
+inspect_evidence_chain {"error": "block commitment or linkage mismatch", "valid": false}
+verify_inclusion_proof {"error": "odd leaf must duplicate itself", "valid": false}
+duplicate-property rejection: {'valid': False, 'error': 'duplicate JSON property'}
+5/5 real MCP stdio calls verified

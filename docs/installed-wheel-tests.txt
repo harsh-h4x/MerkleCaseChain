@@ -1,0 +1,34 @@
+test_conflict_without_majority_is_rejected (test_ledger.LedgerTests.test_conflict_without_majority_is_rejected) ... ok
+test_deterministic_tip (test_ledger.LedgerTests.test_deterministic_tip) ... ok
+test_duplicate_record_validation (test_ledger.LedgerTests.test_duplicate_record_validation) ... ok
+test_every_inclusion_proof (test_ledger.LedgerTests.test_every_inclusion_proof) ... ok
+test_exact_majority_with_conflicting_replica (test_ledger.LedgerTests.test_exact_majority_with_conflicting_replica) ... ok
+test_invalid_replica_cannot_vote (test_ledger.LedgerTests.test_invalid_replica_cannot_vote) ... ok
+test_invalid_shapes_and_bounds (test_ledger.LedgerTests.test_invalid_shapes_and_bounds) ... ok
+test_json_duplicate_and_nonfinite (test_ledger.LedgerTests.test_json_duplicate_and_nonfinite) ... ok
+test_json_size_bound (test_ledger.LedgerTests.test_json_size_bound) ... ok
+test_odd_leaf_self_duplicate (test_ledger.LedgerTests.test_odd_leaf_self_duplicate) ... ok
+test_proof_bad_sibling_type (test_ledger.LedgerTests.test_proof_bad_sibling_type) ... ok
+test_proof_count_tamper (test_ledger.LedgerTests.test_proof_count_tamper) ... ok
+test_proof_extra_and_short_siblings (test_ledger.LedgerTests.test_proof_extra_and_short_siblings) ... ok
+test_proof_index_out_of_range (test_ledger.LedgerTests.test_proof_index_out_of_range) ... ok
+test_proof_wrong_index (test_ledger.LedgerTests.test_proof_wrong_index) ... ok
+test_record_key_order_irrelevant (test_ledger.LedgerTests.test_record_key_order_irrelevant) ... ok
+test_record_list_order_material (test_ledger.LedgerTests.test_record_list_order_material) ... ok
+test_record_restrictions (test_ledger.LedgerTests.test_record_restrictions) ... ok
+test_repeated_record_candidate_rejected (test_ledger.LedgerTests.test_repeated_record_candidate_rejected) ... ok
+test_rewritten_chain_without_anchor_can_validate (test_ledger.LedgerTests.test_rewritten_chain_without_anchor_can_validate) ... ok
+test_single_leaf_proof (test_ledger.LedgerTests.test_single_leaf_proof) ... ok
+test_tampered_batch_digest_rejected (test_ledger.LedgerTests.test_tampered_batch_digest_rejected) ... ok
+test_tampered_explicit_digest_rejected (test_ledger.LedgerTests.test_tampered_explicit_digest_rejected) ... ok
+test_tampered_header_rejected (test_ledger.LedgerTests.test_tampered_header_rejected) ... ok
+test_tampered_record_rejected (test_ledger.LedgerTests.test_tampered_record_rejected) ... ok
+test_vote_count_fixed (test_ledger.LedgerTests.test_vote_count_fixed) ... ok
+test_wrong_anchor_rejected (test_ledger.LedgerTests.test_wrong_anchor_rejected) ... ok
+test_wrong_link_rejected (test_ledger.LedgerTests.test_wrong_link_rejected) ... ok
+test_wrong_record_and_block_anchor (test_ledger.LedgerTests.test_wrong_record_and_block_anchor) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.010s
+
+OK
