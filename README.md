@@ -1,8 +1,6 @@
 # MerkleCaseChain
 
-**Offline educational evidence batch ledger · Python library, CLI and optional read-only MCP.**
-
-A small runnable reference for learning commitments and permissioned-ledger concepts, using fictional records only. It makes deterministic hash-linked blocks, explicit ordered batch digests, Merkle inclusion proofs, and an in-process simulation of three replica votes on a candidate. It is not a real network blockchain, decentralized ledger, production evidence system, or financial protocol.
+A Python library, CLI and optional read-only MCP server for learning evidence commitments with fictional records. Builds hash-linked blocks, ordered batch digests and Merkle proofs, with an in-process simulation of three replica votes. Runs locally; it is not a blockchain network, production evidence system or financial protocol.
 
 Repository: [harsh-h4x/MerkleCaseChain](https://github.com/harsh-h4x/MerkleCaseChain) · MIT licensed.
 
