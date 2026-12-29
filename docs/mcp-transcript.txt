@@ -1,5 +1,14 @@
-/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
-  warnings.warn(
+MCP stdio smoke test — 2026-12-29 UTC
+
+Source: https://github.com/harsh-h4x/MerkleCaseChain/actions/runs/52415584468/job/162138173107
+Revision tested: d8d2b3d11de70167b5a19be6894a62dc2ff1faed
+Environment: GitHub Actions Ubuntu, Python 3.12
+Resolved versions: merklecasechain 0.1.0, mcp 1.30.0, pydantic 2.14.4, pydantic-settings 2.16.4
+Command: python docs/smoke_mcp.py
+The following lines are the actual smoke-test output with runner timestamps removed.
+No Pydantic incomplete-field warning was present in this successful smoke-test step.
+These checks use synthetic data and verify consistency, not evidence authenticity.
+
 Processing request of type ListToolsRequest
 Processing request of type CallToolRequest
 Processing request of type CallToolRequest
